@@ -1,0 +1,71 @@
+PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2023-2026 shadow3aaa. All rights reserved.
+
+This software and associated documentation files (the "Software") are
+proprietary and confidential. The Software is licensed, not sold.
+
+1. License grant
+
+Subject to the terms of this License, the copyright holder grants you a
+limited, non-exclusive, non-transferable, revocable license to install and
+use the Software on devices that you own or control, solely for your
+personal, non-commercial use.
+
+2. Restrictions
+
+You may not:
+
+  (a) copy, reproduce, distribute, publish, sublicense, sell, rent, lease,
+      or otherwise make the Software available to any third party;
+
+  (b) modify, adapt, translate, or create derivative works of the
+      Software;
+
+  (c) reverse engineer, decompile, disassemble, or attempt to derive the
+      source code of the Software, except to the extent permitted by
+      applicable law;
+
+  (d) remove, alter, or obscure any copyright, trademark, or other
+      proprietary notice in the Software; or
+
+  (e) use the Software for any commercial purpose.
+
+3. Ownership
+
+The copyright holder retains all right, title, and interest in and to the
+Software, including all intellectual property rights. No rights are
+granted except as expressly stated in this License. All rights not
+expressly granted are reserved.
+
+4. Third-party components
+
+The Software may include third-party components licensed under their own
+terms. See the NOTICES file for details. Those terms apply to the
+respective components and prevail over this License to the extent of any
+conflict.
+
+5. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR
+ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. Termination
+
+This License terminates automatically if you breach any of its terms.
+Upon termination, you must stop using the Software and delete all copies
+in your possession or control.
+
+7. Historical versions
+
+Versions of the Software up to and including the commit tagged
+`gpl-final` were released under the GNU General Public License version 3.
+Those versions remain available under GPL-3.0 for anyone who received
+them. The complete GPL-3.0 text and the corresponding source are
+preserved in the `gpl-final` tag. This License applies only to versions
+distributed under this License.

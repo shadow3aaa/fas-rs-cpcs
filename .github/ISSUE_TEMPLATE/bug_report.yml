@@ -1,0 +1,61 @@
+name: Bug 反馈 / 调度异常报告
+description: 反馈客户端故障、环境自检异常或特定游戏掉帧/未介入问题（需附带 Pacer 导出的调试信息包）
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先在 **Pacer → 设置 → 导出调试信息包** 生成压缩包（保存在 `/sdcard`），并在下方上传。未附带调试信息包的调度问题无法定位，将直接关闭。
+
+  - type: input
+    id: version
+    attributes:
+      label: Pacer 与核心版本
+      description: 可在 Pacer 主页底部或「设置 → 关于 Pacer」查看
+      placeholder: "例如 v5.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: 设备型号、系统与内核版本
+      description: 机型 / SoC / ROM 版本 / 内核版本（uname -r）
+      placeholder: "例如 一加 12 (8 Gen 3) / ColorOS 15 / 6.1.75-android14"
+    validations:
+      required: true
+
+  - type: input
+    id: root_manager
+    attributes:
+      label: Root 管理器及版本
+      placeholder: "例如 KernelSU Next v1.0.5 / Magisk 28.1 / APatch"
+    validations:
+      required: true
+
+  - type: textarea
+    id: other_modules
+    attributes:
+      label: 同时启用的其他模块或调度工具
+      description: 请如实列出是否安装了 Uperf、Scene 调频配置、温控移除模块或线程绑核模块
+      placeholder: "无 / 仅启用了 xxx"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题现象与复现步骤
+      description: 如果是特定游戏问题，请写明应用包名、游戏内画质帧率设置以及具体表现
+      placeholder: "包名：com.xxx.xxx\n现象：..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: debug_bundle
+    attributes:
+      label: Pacer 调试信息包（拖拽上传到此处）
+      description: 请将 `/sdcard` 下由 Pacer 导出的调试压缩包直接拖入下方输入框上传（不含任何隐私授权私钥）
+    validations:
+      required: true
