@@ -1,5 +1,5 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
   - name: 获取激活码（爱发电）
     url: https://afdian.com/item/37d68660fb0d11f1a9b1525400c8052f
-    about: 购买前请先下载安装 Pacer 完成免费硬件兼容性自检
+    about: 请先下载 Pacer 完成免费硬件自检并开启 7 天免费试用，确认兼容且效果满意后再购买
