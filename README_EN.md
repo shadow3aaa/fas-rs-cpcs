@@ -24,4 +24,4 @@ Userspace critical-path-aware CPU frequency governor for Android.
 ## Copyright
 
 Copyright © 2023-2026 `shadow3aaa`. All rights reserved.  
-For the open-source version, see [shadow3aaa/fas-rs](https://github.com/shadow3aaa/fas-rs).
+For the open-source version without CPCS, see [shadow3aaa/fas-rs](https://github.com/shadow3aaa/fas-rs).

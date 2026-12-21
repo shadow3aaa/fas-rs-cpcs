@@ -24,4 +24,4 @@ Android 用户态关键路径感知调频器。
 ## 版权声明
 
 Copyright © 2023-2026 `shadow3aaa`. All rights reserved.  
-开源版本见 [shadow3aaa/fas-rs](https://github.com/shadow3aaa/fas-rs)。
+不带 CPCS 的开源版本见 [shadow3aaa/fas-rs](https://github.com/shadow3aaa/fas-rs)。
